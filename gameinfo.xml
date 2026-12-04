@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Wing Commander Armada.sh</path>
+    <name>Wing Commander Armada</name>
+    <image>./armada/armada.png</image>
+    <desc>Wing Commander Armada (1994). DOS version, bundled emulator. Game data not included.</desc>
+    <releasedate>1994</releasedate>
+    <developer>Origin Systems</developer>
+    <publisher>Origin Systems</publisher>
+    <genre>Space Combat Sim</genre>
+  </game>
+</gameList>

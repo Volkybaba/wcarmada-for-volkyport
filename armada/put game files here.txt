@@ -1,0 +1,4 @@
+Put your Wing Commander Armada game files here.
+Copy the contents of your own Wing Commander Armada (1994) into this folder
+(ARMADA.EXE, ARMADACD.EXE, DATA/, ARMADACD/, and the other game files).
+Do NOT delete this folder.

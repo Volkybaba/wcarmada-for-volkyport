@@ -1,0 +1,40 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "availability": "paid",
+    "desc": "Wing Commander Armada (1994, Origin). DOS version running with the bundled emulator (no install needed). No game data included.",
+    "desc_md": null,
+    "exp": false,
+    "genres": [
+      "action",
+      "simulation"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Requires your own Wing Commander Armada game files. After installing the port, copy your Armada files into armada/ (ARMADA.EXE, ARMADACD.EXE, DATA/, ARMADACD/, and the other game files). The emulator and its libraries are bundled; no apt install needed.",
+    "inst_md": null,
+    "min_glibc": "2.38",
+    "porter": [
+      "Volkan"
+    ],
+    "reqs": [],
+    "rtr": false,
+    "runtime": [],
+    "title": "Wing Commander Armada"
+  },
+  "items": [
+    "Wing Commander Armada.sh",
+    "armada"
+  ],
+  "items_opt": [],
+  "name": "wcarmada.zip",
+  "version": 4
+}
