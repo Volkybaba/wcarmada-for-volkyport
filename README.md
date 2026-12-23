@@ -2,6 +2,8 @@
 
 # Wing Commander Armada
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander Armada (1994) — DOS surumu, pakete dahil emulator ile calisir, kurulum gerekmez. Oyun dosyalari pakete DAHIL DEGILDIR — kendi yasal kopyanizi kullanmalisiniz.
